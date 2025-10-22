@@ -1,0 +1,73 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f0f0, #ffffff);
+  color: #000000;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1, h2 {
+  font-weight: normal;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #4169E1; 
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background-color: #3154ad;
+}
+
+.cookie-button {
+  display: block;
+  margin: 20px auto;
+  width: 120px;
+  height: 120px;
+  border: none;
+  border-radius: 50%;
+  background: url('../assets/cookie.png') no-repeat center;
+  background-size: cover;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: transform 0.2s;
+}
+.cookie-button:hover {
+  transform: scale(1.05);
+}
+
+.login-container {
+  max-width: 400px;
+  margin-top: 80px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+.login-input {
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
